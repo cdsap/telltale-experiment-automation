@@ -1,6 +1,6 @@
 {
   "agp": "9.5.3",
-  "gradle": "9.9.3",
+  "gradle": "9.9.4",
   "kotlin": "2.5.0",
   "projectGenerator": "v0.7.1"
 }
